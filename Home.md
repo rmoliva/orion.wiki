@@ -5,7 +5,7 @@ Welcome to the orion wiki!
 
 ## Tablas soportadas
 
-* [Maze Rats](Maze Rats)
+* [Maze Rats](MazeRats)
 * [Mythic](Mythic)
 * [One Shots Dungeon World](One Shot Dungeon World)
 
