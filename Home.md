@@ -1,11 +1,11 @@
 Welcome to the orion wiki!
 
-[Cómo ejecutar la línea de comandos ](CommandLine)
+* [Cómo ejecutar la línea de comandos ](CommandLine)
 
 
 ## Tablas soportadas
 
-[Maze Rats](MazeRats)
-[Mythic](Mythic)
-[One Shots Dungeon World](OneShotDW)
+* [Maze Rats](MazeRats)
+* [Mythic](Mythic)
+* [One Shots Dungeon World](OneShotDW)
 
