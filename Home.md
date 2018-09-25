@@ -7,5 +7,5 @@ Welcome to the orion wiki!
 
 * [Maze Rats](Maze-Rats)
 * [Mythic](Mythic)
-* [One Shots Dungeon World](One Shot Dungeon World)
+* [One Shots Dungeon World](One-Shot-Dungeon-World)
 
