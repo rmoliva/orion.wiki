@@ -13,14 +13,16 @@ chmod +x cli.ts
 A partir de aquí se puede ejecutar el programa mediante línea de comandos:
 
 ```
-$ ./cli.ts -h
-Usage: cli.ts [options]
+$ Usage: cli.ts [options]
 
 Options:
 
   -v, --version                output the version number
+  -l, --locale [locale]        Locale (defaults to 'es')
   -n, --namespace [namespace]  Namespace
   -t, --type [type]            Type
-  -c, --count [count]          Number of generated elements
+  -c, --count [count]          Number of generated elements (defaults to 1)
+  -d, --debug [debug]          Debug (defaults to false)
+  -s, --connector [connector]  0-Remote, 1-Local (defaults to 0)
   -h, --help                   output usage information
 ```
